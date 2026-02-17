@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Portfolio Builder</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <!-- INPUT SECTION -->
+    <div class="form-section">
+        <h2>Build Your Portfolio</h2>
+        <label>Select Template</label>
+            <select id="template">
+                <option value="template1">Minimal Dark</option>
+                <option value="template2">Clean Light</option>
+            </select>
+
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Your Name">
+
+        <label>About You</label>
+        <textarea id="about" placeholder="Short bio"></textarea>
+
+        <label>Skills (comma separated)</label>
+        <input type="text" id="skills" placeholder="HTML, CSS, JS">
+
+        <label>Project Title</label>
+        <input type="text" id="project">
+
+        <label>Contact Email</label>
+        <input type="email" id="email">
+
+    </div>
+
+    <!-- PREVIEW SECTION -->
+    <div class="preview-section template1" id="preview">
+        <h1 id="preview-name">Your Name</h1>
+        <p id="preview-about">Your bio will appear here</p>
+
+        <h3>Skills</h3>
+        <ul id="preview-skills"></ul>
+
+        <h3>Project</h3>
+        <p id="preview-project">Your project title</p>
+
+        <h3>Contact</h3>
+        <p id="preview-email">your@email.com</p>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

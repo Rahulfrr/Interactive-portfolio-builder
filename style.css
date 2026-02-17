@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.form-section, .preview-section {
+    width: 50%;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.form-section {
+    background: #ffffff;
+}
+
+.preview-section {
+    background: #0f172a;
+    color: #ffffff;
+}
+
+input, textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 8px;
+}
+
+textarea {
+    height: 80px;
+}
+
+ul {
+    list-style-type: square;
+}
+/* TEMPLATE 1 - DARK (Default) */
+.template1 {
+    background: #0f172a;
+    color: #ffffff;
+}
+
+/* TEMPLATE 2 - LIGHT */
+.template2 {
+    background: #ffffff;
+    color: #000000;
+    border-left: 2px solid #ddd;
+}
+
+/* Shared styling */
+.preview-section h1 {
+    margin-top: 0;
+}
+
+.preview-section h3 {
+    margin-top: 20px;
+}
+
